@@ -18,7 +18,7 @@ export async function POST(req: Request) {
         {
           parameters: jsonSchema(tool.parameters!),
         },
-      ]),
+      ])
     ),
   });
 
